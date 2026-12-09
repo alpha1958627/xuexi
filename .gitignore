@@ -1,0 +1,8 @@
+*.o
+*.obj
+*.exe
+*.out
+a.exe
+.DS_Store
+Thumbs.db
+desktop.ini
